@@ -18,8 +18,19 @@
 
 ## Lösungsmöglichkeiten
 
-### Geringer Aufwand
+### Geringer Umfang
+Umsetzung der Stammliste in Excel mit einzelnen Tabellenblättern für Wochentage.  
+Aufwand:   
+Kosten: 
 
-### Mittlerer Aufwand
+**Pro**
+* Schnell umsetzbar
+* Geringer Kostenaufwand
 
-### Hoher Aufwand
+**Kontra**
+* Office-Lizenz nötig (ggf. schon da)
+* Erweiterungen (Terminfindung, Ausdruck von Terminzetteln für Patienten etc.) werden deutlich komplexer
+
+### Mittlerer Umfang
+
+### Hoher Umfang
