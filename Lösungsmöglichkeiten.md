@@ -3,11 +3,14 @@ Umsetzung der Stammliste in Excel mit einzelnen Tabellenblättern für Wochentag
 _Aufwand: 10 Stunden_   
 _Kosten: 160 €_  
 
-**Pro**
+### Verteilung Aufwände
+todo
+
+### Pro
 * Schnell umsetzbar
 * Geringer Kostenaufwand
 
-**Kontra**
+### Kontra
 * Office-Lizenz nötig (ggf. schon da)
 * Erweiterungen (Terminfindung, Ausdruck von Terminzetteln für Patienten etc.) später werden deutlich komplexer
 * Zeitliche begrenzte Termine (z.B. 6 Termine, danach raus aus der Stammliste) lassen sich nicht hinzufügen
@@ -17,6 +20,9 @@ _Kosten: 160 €_
 Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen.  
 _Aufwand: x Stunden_   
 _Kosten: x €_  
+
+### Verteilung Aufwände
+todo
 
 ### Pro
 * Einfach erweiterbar, wenn neue Anforderungen kommen
@@ -29,6 +35,9 @@ _Kosten: x €_
 Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen. Zusätzliche Möglichkeit einzelne Termine einzutragen, Stammpatienten für begrenzte Zeit einzutragen, Terminzettel für Patienten drucken zu können und Terminbuch komplett digital führen zu können.  
 _Aufwand: x Stunden_    
 _Kosten: y €_    
+
+### Verteilung Aufwände
+todo
 
 ### Pro
 * Kein A3-Drucker nötig
