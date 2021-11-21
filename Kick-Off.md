@@ -34,7 +34,7 @@ _Kosten: 160 €_
 * Druck lässt sich nicht mit Daten versehen oder an Feiertagen aussetzen
 
 ### Mittlerer Umfang
-Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen.
+Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen.  
 _Aufwand: x Stunden_   
 _Kosten: x €_  
 
@@ -46,9 +46,9 @@ _Kosten: x €_
 * Höherer Zeit-/Kostenaufwand als Excel-Liste
 
 ### Hoher Umfang
-Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen. Zusätzliche Möglichkeit einzelne Termine einzutragen, Stammpatienten für begrenzte Zeit einzutragen, Terminzettel für Patienten drucken zu können und Terminbuch komplett digital führen zu können
-_Aufwand: x Stunden_   
-_Kosten: y €_  
+Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen. Zusätzliche Möglichkeit einzelne Termine einzutragen, Stammpatienten für begrenzte Zeit einzutragen, Terminzettel für Patienten drucken zu können und Terminbuch komplett digital führen zu können.  
+_Aufwand: x Stunden_    
+_Kosten: y €_    
 
 **Pro**
 * Kein A3-Drucker nötig
