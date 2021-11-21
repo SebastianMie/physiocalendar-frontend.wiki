@@ -13,4 +13,13 @@
 * Kein Anschluss ans Web
 
 ## Mögliche Sprachen
-* JavaFX
+* JavaFX 
+* Electron
+
+## Lösungsmöglichkeiten
+
+### Geringer Aufwand
+
+### Mittlerer Aufwand
+
+### Hoher Aufwand
