@@ -1,3 +1,5 @@
+Umfang und Kosten verstehen sich bei jeder Lösung inkl. Nachbearbeitungen, Feedbackschleifen und Behebungen von Fehlern.
+
 ## Geringer Umfang
 Umsetzung der Stammliste in Excel mit einzelnen Tabellenblättern für Wochentage.  
 _Geschätzter Aufwand: 10 Stunden_   
