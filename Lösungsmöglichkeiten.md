@@ -26,6 +26,18 @@ _Aufwand: x Stunden_
 _Kosten: x €_  
 
 ### Verteilung Aufwände
+* Aufsetzen der Projektumgebung: 2h
+* Optisches Design der Anwendung: 4h
+* Grobe Architektur festlegen: 4h
+* Umsetzung der Anforderungen: 36h
+  * Datenmodell aufsetzen: 4h
+  * Stammliste bereitstellen: 10h 
+  * Therapeuten anpassbar machen: 2h 
+  * Laden/Speichern von Backups der Stammliste: 8h
+  * Tagesauswahl zum Drucken mit Feiertagsregel: 2h
+  * Drucken der Stammliste als DIN A3: 10h
+* Puffer für Feedback/Anpassungen: 8h
+* Testing und Qualitätssicherung: 4h
 * Schulung: 4h
 
 ### Pro
@@ -41,10 +53,26 @@ _Aufwand: x Stunden_
 _Kosten: y €_    
 
 ### Verteilung Aufwände
+* Aufsetzen der Projektumgebung: 2h
+* Optisches Design der Anwendung: 8h
+* Grobe Architektur festlegen: 6h
+* Umsetzung der Anforderungen: 76h
+  * Datenmodell aufsetzen: 8h
+  * Stammliste bereitstellen: 10h 
+  * Terminlisten für einzelne Tage digital bereitstellen: 18h
+  * Therapeuten anpassbar machen: 2h 
+  * Stammliste für zeitlich begrenzte Patienten verfügbar machen: 6h
+  * Einmalige Termine pflegbar machen: 6h
+  * Laden/Speichern von Backups der Stammliste: 8h
+  * Tagesauswahl zum Drucken mit Feiertagsregel: 2h
+  * Drucken der Stammliste als DIN A3: 10h
+  * Drucken von Terminzettel für Patienten als DIN A5: 6h
+* Puffer für Feedback/Anpassungen: 8h
+* Testing und Qualitätssicherung: 4h
 * Schulung: 4h
 
 ### Pro
-* Kein A3-Drucker nötig
+* Kein A3-Drucker zwingend nötig
 * Etwas geringerer Aufwand, als wenn diese Lösung erst später "hinzugebaut" wird -> Rüstzeit
 
 ### Kontra
