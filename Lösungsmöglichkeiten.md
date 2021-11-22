@@ -1,7 +1,7 @@
 ## Geringer Umfang
 Umsetzung der Stammliste in Excel mit einzelnen Tabellenblättern für Wochentage.  
-_Aufwand: 10 Stunden_   
-_Kosten: 160 €_  
+_Geschätzter Aufwand: 10 Stunden_   
+_Geschätzte Kosten: 160 €_  
 
 ### Verteilung Aufwände
 * Anlegen Stammdaten Excel-Sheet: 4h
@@ -22,8 +22,8 @@ _Kosten: 160 €_
 
 ## Mittlerer Umfang
 Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen.  
-_Aufwand: x Stunden_   
-_Kosten: x €_  
+_Geschätzter Aufwand: 62 Stunden_   
+_Geschätzte Kosten: 992 €_  
 
 ### Verteilung Aufwände
 * Aufsetzen der Projektumgebung: 2h
@@ -49,8 +49,8 @@ _Kosten: x €_
 
 ## Hoher Umfang
 Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen. Zusätzliche Möglichkeit einzelne Termine einzutragen, Stammpatienten für begrenzte Zeit einzutragen, Terminzettel für Patienten drucken zu können und Terminbuch komplett digital führen zu können.  
-_Aufwand: x Stunden_    
-_Kosten: y €_    
+_Geschätzter Aufwand: 108 Stunden_    
+_Geschätzte Kosten: 1728 €_    
 
 ### Verteilung Aufwände
 * Aufsetzen der Projektumgebung: 2h
