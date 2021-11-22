@@ -4,7 +4,11 @@ _Aufwand: 10 Stunden_
 _Kosten: 160 €_  
 
 ### Verteilung Aufwände
-todo
+* Anlegen Stammdaten Excel-Sheet: 4h
+* Optimierung für DIN A3 Druck: 1h
+* Einpflegen bisheriger Stammdaten: 1h
+* Testing und Qualitätssicherung: 2h
+* Schulung: 2h
 
 ### Pro
 * Schnell umsetzbar
@@ -22,7 +26,7 @@ _Aufwand: x Stunden_
 _Kosten: x €_  
 
 ### Verteilung Aufwände
-todo
+* Schulung: 4h
 
 ### Pro
 * Einfach erweiterbar, wenn neue Anforderungen kommen
@@ -37,7 +41,7 @@ _Aufwand: x Stunden_
 _Kosten: y €_    
 
 ### Verteilung Aufwände
-todo
+* Schulung: 4h
 
 ### Pro
 * Kein A3-Drucker nötig
