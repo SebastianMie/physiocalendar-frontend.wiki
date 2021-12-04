@@ -51,20 +51,21 @@ _Geschätzte Kosten: 992 €_
 
 ## Hoher Umfang
 Umsetzung einer Desktop-Anwendung, um die Stammliste zu pflegen, zu speichern und für eine gewählte Zahl an Tagen ausdrucken zu lassen. Zusätzliche Möglichkeit einzelne Termine einzutragen, Stammpatienten für begrenzte Zeit einzutragen, Terminzettel für Patienten drucken zu können und Terminbuch komplett digital führen zu können.  
-_Geschätzter Aufwand: 108 Stunden_    
-_Geschätzte Kosten: 1728 €_    
+_Geschätzter Aufwand: 112 Stunden_    
+_Geschätzte Kosten: 1792 €_    
 
 ### Verteilung Aufwände
 * Aufsetzen der Projektumgebung: 2h
 * Optisches Design der Anwendung: 8h
 * Grobe Architektur festlegen: 6h
-* Umsetzung der Anforderungen: 76h
+* Umsetzung der Anforderungen: 80h
   * Datenmodell aufsetzen: 8h
   * Stammliste bereitstellen: 10h 
   * Terminlisten für einzelne Tage digital bereitstellen: 18h
   * Therapeuten anpassbar machen: 2h 
   * Stammliste für zeitlich begrenzte Patienten verfügbar machen: 6h
   * Einmalige Termine pflegbar machen: 6h
+  * Terminfinder: 4h
   * Laden/Speichern von Backups der Stammliste: 8h
   * Tagesauswahl zum Drucken mit Feiertagsregel: 2h
   * Drucken der Stammliste als DIN A3: 10h
