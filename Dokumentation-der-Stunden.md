@@ -2,7 +2,7 @@
 
 | Buchungsposition | Tätigkeit/Issue                                | Schätzung | Aufwand |
 |------------------|------------------------------------------------|-----------|---------|
-| 1                | [Issues und TODOs formulieren](../../issues/1) | -         | 0,5h    |
+| 1                | [Issues und TODOs formulieren](../issues/1) | -         | 0,5h    |
 |                  |                                                |           |         |
 |                  |                                                |           |         |
 |                  |                                                |           |         |
