@@ -1,12 +1,14 @@
+Offenes TODO: Geschätzte und benötigte Aufwände (per Buchungsposition) als Excel festhalten
+
 ## Aufwände
 
-| Buchungsposition | Tätigkeit/Issue                                | Schätzung | Aufwand |
-|------------------|------------------------------------------------|-----------|---------|
+| Buchungsposition | Tätigkeit/Issue                             | Schätzung | Aufwand |
+|------------------|---------------------------------------------|-----------|---------|
 | 1                | [Issues und TODOs formulieren](../issues/1) | -         | 0,5h    |
-|                  |                                                |           |         |
-|                  |                                                |           |         |
-|                  |                                                |           |         |
-|                  |                                                |           |         |
+|                  |                                             |           |         |
+|                  |                                             |           |         |
+|                  |                                             |           |         |
+|                  |                                             |           |         |
 
 ## Vorhandene Buchungspositionen
 
