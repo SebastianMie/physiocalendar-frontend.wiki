@@ -67,8 +67,8 @@ _Geschätzte Kosten: 1792 €_
   * Einmalige Termine pflegbar machen: 6h
   * Terminfinder: 4h
   * Laden/Speichern von Backups der Stammliste: 8h
-  * Tagesauswahl zum Drucken mit Feiertagsregel: 2h
-  * Drucken der Stammliste als DIN A3: 10h
+  * ~Tagesauswahl zum Drucken mit Feiertagsregel: 2h~
+  * ~Drucken der Stammliste als DIN A3: 10h~
   * Drucken von Terminzettel für Patienten als DIN A5: 6h
 * Puffer für Feedback/Anpassungen: 8h
 * Testing und Qualitätssicherung: 4h
