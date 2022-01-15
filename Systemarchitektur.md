@@ -2,6 +2,13 @@
 
 * IDE: VS Code mit JavaFX Plugins nach [diesem Video](https://www.youtube.com/watch?v=H67COH9F718)
 * Frontend/Backend (nicht getrennt): [Java FX 17 mit JDK 17 und Maven](https://openjfx.io/openjfx-docs/#install-java)
-* Build Pipeline mit Github Actions (Java with Maven by GitHub Actions)
+* Target Resolution: 1080p für 14 Zoll Display (wenn möglich testen auf passendem Gerät)
 
-##
+## CI/CD und Branching
+* Build Pipeline mit Github Actions (Java with Maven by GitHub Actions)
+  * Ausführung der Pipeline bei jedem Push (soll immer sauber durchlaufen)
+* Gitflow, Stundendokumentation wird nicht mehr versioniert
+  * Master-Branch und Feature-Branches
+  * Zusammenführung per PR
+  * Prüfung von Mergebarkeit mit CI-Pipeline bei PRs
+  * Erstellung von Ausführbaren .jar oder .exe bei jedem PR
