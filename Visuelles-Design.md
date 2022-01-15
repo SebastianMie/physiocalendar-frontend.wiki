@@ -2,5 +2,7 @@ Im Folgenden werden Navigation Model und Scribbles dargestellt. Die Scribbles si
 
 ## Navigation Model
 
+![](docs/visualdesign/Navigation Model.png)
+
 ## Scribbles
 
