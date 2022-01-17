@@ -14,6 +14,7 @@
   * Erstellung von Ausführbaren .jar oder .exe bei jedem PR
 
 ## UML-Klassendiagramm
+Alle Attribute wurden auf private gesetzt, getter und setter wurden zur besseren Lesbarkeit nicht eingezeichnet.
 
 ### Deutsch
 
