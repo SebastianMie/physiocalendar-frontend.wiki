@@ -22,5 +22,7 @@ Alle Attribute wurden auf private gesetzt, getter und setter wurden zur besseren
 
 ### Englisch
 
+![](https://github.com/astrutz/physiocalendar/blob/master/docs/systemarchitecture/Class%20Model%20EN.png)
+
 ### Englisch mit Methoden
 tbd, eventuell nicht benötigt
