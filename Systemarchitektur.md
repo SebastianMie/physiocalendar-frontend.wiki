@@ -18,7 +18,7 @@ Alle Attribute wurden auf private gesetzt, getter und setter wurden zur besseren
 
 ### Deutsch
 
-https://github.com/astrutz/physiocalendar/blob/master/docs/systemarchitecture/Class%20Model.png
+![](https://github.com/astrutz/physiocalendar/blob/master/docs/systemarchitecture/Class%20Model.png)
 
 ### Englisch
 
