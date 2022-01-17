@@ -12,3 +12,12 @@
   * Zusammenführung per PR
   * Prüfung von Mergebarkeit mit CI-Pipeline bei PRs
   * Erstellung von Ausführbaren .jar oder .exe bei jedem PR
+
+## UML-Klassendiagramm
+
+### Deutsch
+
+### Englisch
+
+### Englisch mit Methoden
+tbd, eventuell nicht benötigt
