@@ -7,7 +7,7 @@
 * Target Resolution: 1080p für 14 Zoll Display (wenn möglich testen auf passendem Gerät)
 
 ## CI/CD und Branching
-* Build Pipeline mit Github Actions ([Java with Maven by GitHub Actions](https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-maven))
+* Build Pipeline mit Github Actions ~~([Java with Maven by GitHub Actions](https://help.github.com/actions/language-and-framework-guides/building-and-testing-java-with-maven))~~ ([Node.js by GitHub Actions](https://github.com/actions/setup-node))
   * Ausführung der Pipeline bei jedem Push (soll immer sauber durchlaufen)
 * Gitflow, Stundendokumentation wird nicht mehr versioniert
   * Master-Branch und Feature-Branches
